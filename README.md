@@ -149,3 +149,9 @@ P3HT time-holdout RMSE (four points):
 The nominal-prior/no-residual Transformer gives the best synthetic OOD result by a very small margin over the physics-biased/no-residual variant. The pointwise MLP is best on ID. Full PolyCrystFormer improves on nominal kinetics and prior-free Transformer but does not beat either simpler learned comparison on all splits. The ablation suggests an inaccurate prior penalty can be counterproductive. Experimental P3HT calibration compares only the prespecified full model and two classical baselines; learned variants were not tested experimentally. No variant was tuned on the holdout.
 
 Notebook cells were executed sequentially in-process using IPython because the hosted environment disallows Jupyter TCP transport. No training results are fabricated; training was run by the Python CLI.
+
+## LinkedIn portfolio
+
+**Project title:** PolyCrystFormer — Physics-Informed Transformer for Polymer Crystal Growth
+
+Listed in the Projects section of [John Onyango Agumba’s LinkedIn profile](https://www.linkedin.com/in/john-agumba-jakobura/).
