@@ -1,0 +1,211 @@
+model,seed,temperature_C,time_h,prediction_um,observed_um,partition
+Anchored linear,-1,54,4,10.5,,unobserved
+Anchored linear,-1,54,5,13.0,,unobserved
+Anchored linear,-1,54,6,15.499999999999996,16.0,fit
+Anchored linear,-1,54,7,18.0,,unobserved
+Anchored linear,-1,54,8,20.499999999999996,,unobserved
+Anchored linear,-1,54,9,23.0,25.0,fit
+Anchored linear,-1,54,10,25.499999999999996,,unobserved
+Anchored linear,-1,54,11,27.999999999999996,,unobserved
+Anchored linear,-1,54,12,30.499999999999993,29.0,fit
+Anchored linear,-1,54,13,32.99999999999999,,unobserved
+Anchored linear,-1,54,14,35.49999999999999,,unobserved
+Anchored linear,-1,54,15,37.99999999999999,,unobserved
+Anchored linear,-1,54,16,40.49999999999999,,unobserved
+Anchored linear,-1,54,17,42.99999999999999,,unobserved
+Anchored linear,-1,54,18,45.49999999999999,36.0,holdout
+Anchored linear,-1,54,19,47.99999999999999,,unobserved
+Anchored linear,-1,54,20,50.499999999999986,,unobserved
+Anchored linear,-1,54,21,52.99999999999999,,unobserved
+Anchored linear,-1,54,22,55.499999999999986,,unobserved
+Anchored linear,-1,54,23,57.999999999999986,,unobserved
+Anchored linear,-1,54,24,60.499999999999986,40.0,holdout
+Anchored linear,-1,66,4,6.357142857142857,,unobserved
+Anchored linear,-1,66,5,7.714285714285715,,unobserved
+Anchored linear,-1,66,6,9.071428571428571,10.0,fit
+Anchored linear,-1,66,7,10.428571428571429,,unobserved
+Anchored linear,-1,66,8,11.785714285714286,,unobserved
+Anchored linear,-1,66,9,13.142857142857146,13.0,fit
+Anchored linear,-1,66,10,14.500000000000002,,unobserved
+Anchored linear,-1,66,11,15.857142857142858,,unobserved
+Anchored linear,-1,66,12,17.214285714285715,17.0,fit
+Anchored linear,-1,66,13,18.571428571428573,,unobserved
+Anchored linear,-1,66,14,19.92857142857143,,unobserved
+Anchored linear,-1,66,15,21.285714285714285,,unobserved
+Anchored linear,-1,66,16,22.642857142857142,,unobserved
+Anchored linear,-1,66,17,24.000000000000004,,unobserved
+Anchored linear,-1,66,18,25.357142857142854,25.0,holdout
+Anchored linear,-1,66,19,26.71428571428571,,unobserved
+Anchored linear,-1,66,20,28.071428571428577,,unobserved
+Anchored linear,-1,66,21,29.42857142857143,,unobserved
+Anchored linear,-1,66,22,30.785714285714285,,unobserved
+Anchored linear,-1,66,23,32.142857142857146,,unobserved
+Anchored linear,-1,66,24,33.5,32.0,holdout
+Nominal kinetics,-1,54,4,11.229965090751648,,unobserved
+Nominal kinetics,-1,54,5,14.204871654510498,,unobserved
+Nominal kinetics,-1,54,6,16.9448584318161,16.0,fit
+Nominal kinetics,-1,54,7,19.468483328819275,,unobserved
+Nominal kinetics,-1,54,8,21.79282307624817,,unobserved
+Nominal kinetics,-1,54,9,23.933619260787964,25.0,fit
+Nominal kinetics,-1,54,10,25.905364751815796,,unobserved
+Nominal kinetics,-1,54,11,27.721408009529114,,unobserved
+Nominal kinetics,-1,54,12,29.394042491912842,29.0,fit
+Nominal kinetics,-1,54,13,30.93459904193878,,unobserved
+Nominal kinetics,-1,54,14,32.35350251197815,,unobserved
+Nominal kinetics,-1,54,15,33.6603581905365,,unobserved
+Nominal kinetics,-1,54,16,34.864020347595215,,unobserved
+Nominal kinetics,-1,54,17,35.97262799739838,,unobserved
+Nominal kinetics,-1,54,18,36.99369430541992,36.0,holdout
+Nominal kinetics,-1,54,19,37.934133410453796,,unobserved
+Nominal kinetics,-1,54,20,38.80030810832977,,unobserved
+Nominal kinetics,-1,54,21,39.59808349609375,,unobserved
+Nominal kinetics,-1,54,22,40.33286273479462,,unobserved
+Nominal kinetics,-1,54,23,41.00961685180664,,unobserved
+Nominal kinetics,-1,54,24,41.63293242454529,40.0,holdout
+Nominal kinetics,-1,66,4,6.523722410202026,,unobserved
+Nominal kinetics,-1,66,5,7.994562387466431,,unobserved
+Nominal kinetics,-1,66,6,9.414353966712952,10.0,fit
+Nominal kinetics,-1,66,7,10.784867405891418,,unobserved
+Nominal kinetics,-1,66,8,12.107816338539124,,unobserved
+Nominal kinetics,-1,66,9,13.384851813316345,13.0,fit
+Nominal kinetics,-1,66,10,14.617562294006348,,unobserved
+Nominal kinetics,-1,66,11,15.807494521141052,,unobserved
+Nominal kinetics,-1,66,12,16.95612668991089,17.0,fit
+Nominal kinetics,-1,66,13,18.064889311790466,,unobserved
+Nominal kinetics,-1,66,14,19.13517713546753,,unobserved
+Nominal kinetics,-1,66,15,20.16831338405609,,unobserved
+Nominal kinetics,-1,66,16,21.165597438812256,,unobserved
+Nominal kinetics,-1,66,17,22.128266096115112,,unobserved
+Nominal kinetics,-1,66,18,23.057526350021362,25.0,holdout
+Nominal kinetics,-1,66,19,23.95453453063965,,unobserved
+Nominal kinetics,-1,66,20,24.82040822505951,,unobserved
+Nominal kinetics,-1,66,21,25.656235218048096,,unobserved
+Nominal kinetics,-1,66,22,26.46304965019226,,unobserved
+Nominal kinetics,-1,66,23,27.241861820220947,,unobserved
+Nominal kinetics,-1,66,24,27.99364924430847,32.0,holdout
+PolyCrystFormer,17,54,4,11.227232217788696,,unobserved
+PolyCrystFormer,17,54,5,14.205273985862732,,unobserved
+PolyCrystFormer,17,54,6,16.951054334640503,16.0,fit
+PolyCrystFormer,17,54,7,19.480499625205994,,unobserved
+PolyCrystFormer,17,54,8,21.808597445487976,,unobserved
+PolyCrystFormer,17,54,9,23.949429392814636,25.0,fit
+PolyCrystFormer,17,54,10,25.916221737861633,,unobserved
+PolyCrystFormer,17,54,11,27.721410989761353,,unobserved
+PolyCrystFormer,17,54,12,29.376643896102905,29.0,fit
+PolyCrystFormer,17,54,13,30.89286983013153,,unobserved
+PolyCrystFormer,17,54,14,32.28033781051636,,unobserved
+PolyCrystFormer,17,54,15,33.54865610599518,,unobserved
+PolyCrystFormer,17,54,16,34.70682203769684,,unobserved
+PolyCrystFormer,17,54,17,35.7632577419281,,unobserved
+PolyCrystFormer,17,54,18,36.725831031799316,36.0,holdout
+PolyCrystFormer,17,54,19,37.60190010070801,,unobserved
+PolyCrystFormer,17,54,20,38.39832544326782,,unobserved
+PolyCrystFormer,17,54,21,39.121514558792114,,unobserved
+PolyCrystFormer,17,54,22,39.77743089199066,,unobserved
+PolyCrystFormer,17,54,23,40.37162363529205,,unobserved
+PolyCrystFormer,17,54,24,40.909260511398315,40.0,holdout
+PolyCrystFormer,17,66,4,6.478619575500488,,unobserved
+PolyCrystFormer,17,66,5,7.920631766319275,,unobserved
+PolyCrystFormer,17,66,6,9.326553344726562,10.0,fit
+PolyCrystFormer,17,66,7,10.696864128112793,,unobserved
+PolyCrystFormer,17,66,8,12.032034993171692,,unobserved
+PolyCrystFormer,17,66,9,13.332492113113403,13.0,fit
+PolyCrystFormer,17,66,10,14.598646759986877,,unobserved
+PolyCrystFormer,17,66,11,15.830883383750916,,unobserved
+PolyCrystFormer,17,66,12,17.029568552970886,17.0,fit
+PolyCrystFormer,17,66,13,18.195053935050964,,unobserved
+PolyCrystFormer,17,66,14,19.327685236930847,,unobserved
+PolyCrystFormer,17,66,15,20.427793264389038,,unobserved
+PolyCrystFormer,17,66,16,21.495720744132996,,unobserved
+PolyCrystFormer,17,66,17,22.531796991825104,,unobserved
+PolyCrystFormer,17,66,18,23.53636920452118,25.0,holdout
+PolyCrystFormer,17,66,19,24.509786069393158,,unobserved
+PolyCrystFormer,17,66,20,25.452405214309692,,unobserved
+PolyCrystFormer,17,66,21,26.364600658416748,,unobserved
+PolyCrystFormer,17,66,22,27.246755361557007,,unobserved
+PolyCrystFormer,17,66,23,28.099268674850464,,unobserved
+PolyCrystFormer,17,66,24,28.92255187034607,32.0,holdout
+PolyCrystFormer,42,54,4,11.22753918170929,,unobserved
+PolyCrystFormer,42,54,5,14.205726981163025,,unobserved
+PolyCrystFormer,42,54,6,16.95152223110199,16.0,fit
+PolyCrystFormer,42,54,7,19.480887055397034,,unobserved
+PolyCrystFormer,42,54,8,21.808837354183197,,unobserved
+PolyCrystFormer,42,54,9,23.94948899745941,25.0,fit
+PolyCrystFormer,42,54,10,25.916099548339844,,unobserved
+PolyCrystFormer,42,54,11,27.721133828163147,,unobserved
+PolyCrystFormer,42,54,12,29.376274347305298,29.0,fit
+PolyCrystFormer,42,54,13,30.892479419708252,,unobserved
+PolyCrystFormer,42,54,14,32.280027866363525,,unobserved
+PolyCrystFormer,42,54,15,33.54853391647339,,unobserved
+PolyCrystFormer,42,54,16,34.707000851631165,,unobserved
+PolyCrystFormer,42,54,17,35.76384782791138,,unobserved
+PolyCrystFormer,42,54,18,36.7269366979599,36.0,holdout
+PolyCrystFormer,42,54,19,37.60361075401306,,unobserved
+PolyCrystFormer,42,54,20,38.400715589523315,,unobserved
+PolyCrystFormer,42,54,21,39.12464082241058,,unobserved
+PolyCrystFormer,42,54,22,39.781323075294495,,unobserved
+PolyCrystFormer,42,54,23,40.376290678977966,,unobserved
+PolyCrystFormer,42,54,24,40.91468155384064,40.0,holdout
+PolyCrystFormer,42,66,4,6.4810603857040405,,unobserved
+PolyCrystFormer,42,66,5,7.9247355461120605,,unobserved
+PolyCrystFormer,42,66,6,9.331533312797546,10.0,fit
+PolyCrystFormer,42,66,7,10.70195734500885,,unobserved
+PolyCrystFormer,42,66,8,12.036505341529846,,unobserved
+PolyCrystFormer,42,66,9,13.335666060447693,13.0,fit
+PolyCrystFormer,42,66,10,14.59992527961731,,unobserved
+PolyCrystFormer,42,66,11,15.829762816429138,,unobserved
+PolyCrystFormer,42,66,12,17.025649547576904,17.0,fit
+PolyCrystFormer,42,66,13,18.188059329986572,,unobserved
+PolyCrystFormer,42,66,14,19.317451119422913,,unobserved
+PolyCrystFormer,42,66,15,20.414283871650696,,unobserved
+PolyCrystFormer,42,66,16,21.47901952266693,,unobserved
+PolyCrystFormer,42,66,17,22.512103617191315,,unobserved
+PolyCrystFormer,42,66,18,23.513995110988617,25.0,holdout
+PolyCrystFormer,42,66,19,24.485138058662415,,unobserved
+PolyCrystFormer,42,66,20,25.425976514816284,,unobserved
+PolyCrystFormer,42,66,21,26.336967945098877,,unobserved
+PolyCrystFormer,42,66,22,27.218550443649292,,unobserved
+PolyCrystFormer,42,66,23,28.07117998600006,,unobserved
+PolyCrystFormer,42,66,24,28.89530062675476,32.0,holdout
+PolyCrystFormer,73,54,4,11.224004626274109,,unobserved
+PolyCrystFormer,73,54,5,14.201655983924866,,unobserved
+PolyCrystFormer,73,54,6,16.94871187210083,16.0,fit
+PolyCrystFormer,73,54,7,19.480162858963013,,unobserved
+PolyCrystFormer,73,54,8,21.810229122638702,,unobserved
+PolyCrystFormer,73,54,9,23.952408134937286,25.0,fit
+PolyCrystFormer,73,54,10,25.919485092163086,,unobserved
+PolyCrystFormer,73,54,11,27.723562717437744,,unobserved
+PolyCrystFormer,73,54,12,29.376089572906494,29.0,fit
+PolyCrystFormer,73,54,13,30.88788390159607,,unobserved
+PolyCrystFormer,73,54,14,32.2691410779953,,unobserved
+PolyCrystFormer,73,54,15,33.529481291770935,,unobserved
+PolyCrystFormer,73,54,16,34.67795550823212,,unobserved
+PolyCrystFormer,73,54,17,35.72306931018829,,unobserved
+PolyCrystFormer,73,54,18,36.672818660736084,36.0,holdout
+PolyCrystFormer,73,54,19,37.534695863723755,,unobserved
+PolyCrystFormer,73,54,20,38.31571340560913,,unobserved
+PolyCrystFormer,73,54,21,39.0224426984787,,unobserved
+PolyCrystFormer,73,54,22,39.66100811958313,,unobserved
+PolyCrystFormer,73,54,23,40.23712873458862,,unobserved
+PolyCrystFormer,73,54,24,40.75612723827362,40.0,holdout
+PolyCrystFormer,73,66,4,6.484496593475342,,unobserved
+PolyCrystFormer,73,66,5,7.930755615234375,,unobserved
+PolyCrystFormer,73,66,6,9.339183568954468,10.0,fit
+PolyCrystFormer,73,66,7,10.710176825523376,,unobserved
+PolyCrystFormer,73,66,8,12.044146656990051,,unobserved
+PolyCrystFormer,73,66,9,13.341507315635681,13.0,fit
+PolyCrystFormer,73,66,10,14.60268497467041,,unobserved
+PolyCrystFormer,73,66,11,15.828102827072144,,unobserved
+PolyCrystFormer,73,66,12,17.01820194721222,17.0,fit
+PolyCrystFormer,73,66,13,18.173423409461975,,unobserved
+PolyCrystFormer,73,66,14,19.294220209121704,,unobserved
+PolyCrystFormer,73,66,15,20.38104385137558,,unobserved
+PolyCrystFormer,73,66,16,21.434375643730164,,unobserved
+PolyCrystFormer,73,66,17,22.454679012298584,,unobserved
+PolyCrystFormer,73,66,18,23.442451655864716,25.0,holdout
+PolyCrystFormer,73,66,19,24.398180842399597,,unobserved
+PolyCrystFormer,73,66,20,25.322377681732178,,unobserved
+PolyCrystFormer,73,66,21,26.215553283691406,,unobserved
+PolyCrystFormer,73,66,22,27.078235149383545,,unobserved
+PolyCrystFormer,73,66,23,27.910953760147095,,unobserved
+PolyCrystFormer,73,66,24,28.714263439178467,32.0,holdout

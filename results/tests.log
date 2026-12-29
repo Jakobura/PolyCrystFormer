@@ -1,0 +1,11 @@
+test_bounds_monotonicity (test_polycryst.TestPolyCrystFormer.test_bounds_monotonicity) ... ok
+test_causality (test_polycryst.TestPolyCrystFormer.test_causality) ... ok
+test_data_reproducible (test_polycryst.TestPolyCrystFormer.test_data_reproducible) ... ok
+test_gradients (test_polycryst.TestPolyCrystFormer.test_gradients) ... ok
+test_no_test_overlap (test_polycryst.TestPolyCrystFormer.test_no_test_overlap) ... ok
+test_zero_elapsed_time (test_polycryst.TestPolyCrystFormer.test_zero_elapsed_time) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.675s
+
+OK

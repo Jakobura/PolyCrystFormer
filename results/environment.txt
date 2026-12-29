@@ -1,0 +1,7 @@
+Python 3.12.16
+Torch 2.16.0+cpu
+NumPy 2.3.5
+SciPy 1.17.0
+Pandas 2.2.3
+Matplotlib 3.10.8
+CPU training, 45 epochs, seeds 17,42,73

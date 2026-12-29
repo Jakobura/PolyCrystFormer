@@ -1,0 +1,22 @@
+Transformer 17 val 0.001254
+Transformer 42 val 0.00102
+Transformer 73 val 0.000273
+PriorTransformer 17 val 0.00038
+PriorTransformer 42 val 0.000357
+PriorTransformer 73 val 0.000337
+PolyCrystFormer 17 val 0.000441
+PolyCrystFormer 42 val 0.000353
+PolyCrystFormer 73 val 0.000396
+Poly_no_bias 17 val 0.000442
+Poly_no_bias 42 val 0.000356
+Poly_no_bias 73 val 0.0004
+Poly_no_residual 17 val 0.00038
+Poly_no_residual 42 val 0.000356
+Poly_no_residual 73 val 0.000333
+           model   RMSE_um   MAE_um  relative_L2  n_test
+ Anchored linear 11.323400 7.964286     0.335923       4
+Nominal kinetics  2.422702 2.143863     0.071873       4
+ PolyCrystFormer  1.834321 1.556727     0.054417       4
+PointwisePINN 17 val 0.000377
+PointwisePINN 42 val 0.000374
+PointwisePINN 73 val 0.000311
