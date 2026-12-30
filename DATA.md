@@ -1,0 +1,3 @@
+# Benchmark data and provenance
+
+See the [scientific formulation and benchmark methodology](README.md) for simulation seeds, normalized variables, splits and model evaluation. The synthetic trajectories are simulations rather than experimental measurements. The file `data/p3ht_growth.csv` contains digitized experimental observations, used only for exploratory calibration and time-holdout assessment; consult the source attribution and limitations in the README and original source before reuse. Preserve train/validation/holdout separation and do not tune against the holdout. Report any changes to digitization, split construction and simulation parameters. No blanket redistribution license for third-party material is asserted.
