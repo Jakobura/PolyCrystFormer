@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you reference this research prototype, cite the repository and the exact revision used. The listed author identifies the project maintainer; consult underlying sources and contributors for additional attribution."
+title: "PolyCrystFormer: Physics-Informed Transformer for Polymer Crystal Growth"
+type: software
+authors:
+  - family-names: Agumba
+    given-names: John Onyango
+    orcid: "https://orcid.org/0000-0003-1990-9137"
+repository-code: "https://github.com/Jakobura/PolyCrystFormer"
+version: "0.1"
