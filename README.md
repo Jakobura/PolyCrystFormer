@@ -1,5 +1,7 @@
 # PolyCrystFormer v0.1 — Physics-informed Transformer for polymer crystal growth
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817631.svg)](https://doi.org/10.5281/zenodo.25817631)
+
 Research prototype for Dr. John Onyango Agumba. First application: P3HT.
 This is an implemented and tested **research prototype**, not a validated universal polymer model or a claim of state-of-the-art performance.
 
@@ -176,3 +178,7 @@ See [reproducible examples and verification guidance](examples/README.md). These
 - Independent reproducibility and collaboration: [open research issue](https://github.com/Jakobura/PolyCrystFormer/issues/1).
 
 This is a research pre-release, not a production-ready or independently validated release. Existing licensing terms remain unchanged.
+
+## Archived software citation
+
+The exact GitHub release [v0.1.0](https://github.com/Jakobura/PolyCrystFormer/releases/tag/v0.1.0) is archived on Zenodo: **[10.5281/zenodo.25817631](https://doi.org/10.5281/zenodo.25817631)**. Cite this DOI when using that specific software archive.
