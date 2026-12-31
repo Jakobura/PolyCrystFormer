@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you reference this research prototype, cite the repository and the exact revision used. The listed author identifies the project maintainer; consult underlying sources and contributors for additional attribution."
+message: "Cite this DOI for the archived software version v0.1.0; for later revisions cite the exact revision used. Consult underlying sources for further attribution."
 title: "PolyCrystFormer: Physics-Informed Transformer for Polymer Crystal Growth"
 type: software
 authors:
@@ -7,4 +7,6 @@ authors:
     given-names: John Onyango
     orcid: "https://orcid.org/0000-0003-1990-9137"
 repository-code: "https://github.com/Jakobura/PolyCrystFormer"
-version: "0.1"
+version: "v0.1.0"
+date-released: 2026-12-30
+doi: "10.5281/zenodo.25817631"
