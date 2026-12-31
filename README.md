@@ -168,3 +168,11 @@ Listed in the Projects section of [John Onyango Agumba’s LinkedIn profile](htt
 ## Reproducibility and examples
 
 See [reproducible examples and verification guidance](examples/README.md). These demonstrate the documented workflow and do not establish independent scientific validation.
+
+
+## Research pre-release and collaboration
+
+- Versioned source archive: [v0.1.0](https://github.com/Jakobura/PolyCrystFormer/releases/tag/v0.1.0).
+- Independent reproducibility and collaboration: [open research issue](https://github.com/Jakobura/PolyCrystFormer/issues/1).
+
+This is a research pre-release, not a production-ready or independently validated release. Existing licensing terms remain unchanged.
